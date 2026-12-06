@@ -16,6 +16,8 @@ Ferramenta em Python que padroniza, valida e deduplica listas de cadastro (Excel
 
 **LGPD:** tudo roda localmente. O relatório e o histórico só contêm números agregados, nunca dados pessoais. Para prints, use `--amostra-mascarada`.
 
+> **Vai só usar a ferramenta?** Leia o [Guia rápido de uso](GUIA_RAPIDO.md), em linguagem simples e sem programação.
+
 ## Instalação (uma vez)
 
 1. Instale o Python 3.11 ou superior (python.org). No Windows, marque **"Add Python to PATH"**.
